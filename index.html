@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAISON — Moda Contemporânea</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-logo">MAISON</div>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-item active">Início</a>
+      <a href="#colecao" class="nav-item">Coleção</a>
+      <a href="#novidades" class="nav-item">Novidades</a>
+      <a href="#sobre" class="nav-item">Sobre</a>
+      <a href="#contato" class="nav-item">Contato</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" aria-label="Buscar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <button class="icon-btn cart-btn" aria-label="Carrinho" id="cartBtn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-grain"></div>
+      <div class="hero-shape shape-1"></div>
+      <div class="hero-shape shape-2"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-sub">Coleção Outono · Inverno 2025</p>
+      <h1 class="hero-title">Elegância<br/><em>sem esforço.</em></h1>
+      <p class="hero-desc">Peças atemporais criadas para quem valoriza o detalhe e vive com intenção.</p>
+      <div class="hero-actions">
+        <a href="#colecao" class="btn btn-primary">Ver Coleção</a>
+        <a href="#novidades" class="btn btn-outline">Novidades</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Role para explorar</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- BANNER DESTAQUE -->
+  <section class="banner-strip">
+    <div class="strip-track">
+      <span>Nova Coleção</span><span class="dot">·</span>
+      <span>Frete Grátis acima de R$299</span><span class="dot">·</span>
+      <span>Peças Sustentáveis</span><span class="dot">·</span>
+      <span>Nova Coleção</span><span class="dot">·</span>
+      <span>Frete Grátis acima de R$299</span><span class="dot">·</span>
+      <span>Peças Sustentáveis</span><span class="dot">·</span>
+      <span>Nova Coleção</span><span class="dot">·</span>
+      <span>Frete Grátis acima de R$299</span><span class="dot">·</span>
+    </div>
+  </section>
+
+  <!-- COLEÇÃO -->
+  <section class="colecao" id="colecao">
+    <div class="section-header">
+      <p class="section-label">Nossa Coleção</p>
+      <h2 class="section-title">Peças Selecionadas</h2>
+    </div>
+
+    <!-- FILTROS -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="feminino">Feminino</button>
+      <button class="filter-btn" data-filter="masculino">Masculino</button>
+      <button class="filter-btn" data-filter="acessorios">Acessórios</button>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+
+      <!-- Card 1 -->
+      <div class="product-card" data-category="feminino">
+        <div class="card-img-wrap">
+          <div class="card-img" style="background: linear-gradient(135deg, #d4c5b0 0%, #b8a898 100%);">
+            <div class="img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.57a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.57a2 2 0 0 0-1.34-2.23z"/></svg>
+            </div>
+          </div>
+          <div class="card-badge">Novo</div>
+          <div class="card-actions">
+            <button class="quick-add" data-name="Casaco Bege Clássico" data-price="389">+ Adicionar</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-cat">Feminino</span>
+          <h3 class="card-name">Casaco Bege Clássico</h3>
+          <div class="card-price">
+            <span class="price-current">R$ 389,00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="product-card" data-category="masculino">
+        <div class="card-img-wrap">
+          <div class="card-img" style="background: linear-gradient(135deg, #2c2c2c 0%, #4a4a4a 100%);">
+            <div class="img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.57a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.57a2 2 0 0 0-1.34-2.23z"/></svg>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="quick-add" data-name="Blazer Carvão Slim" data-price="520">+ Adicionar</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-cat">Masculino</span>
+          <h3 class="card-name">Blazer Carvão Slim</h3>
+          <div class="card-price">
+            <span class="price-current">R$ 520,00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="product-card" data-category="feminino">
+        <div class="card-img-wrap">
+          <div class="card-img" style="background: linear-gradient(135deg, #c9b8c8 0%, #a89aaa 100%);">
+            <div class="img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.57a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.57a2 2 0 0 0-1.34-2.23z"/></svg>
+            </div>
+          </div>
+          <div class="card-badge sale">-20%</div>
+          <div class="card-actions">
+            <button class="quick-add" data-name="Vestido Lila Midi" data-price="268">+ Adicionar</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-cat">Feminino</span>
+          <h3 class="card-name">Vestido Lila Midi</h3>
+          <div class="card-price">
+            <span class="price-old">R$ 335,00</span>
+            <span class="price-current">R$ 268,00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="product-card" data-category="acessorios">
+        <div class="card-img-wrap">
+          <div class="card-img" style="background: linear-gradient(135deg, #c8b898 0%, #a89878 100%);">
+            <div class="img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="16 2 12 6 8 2"/></svg>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="quick-add" data-name="Bolsa Camel Couro" data-price="445">+ Adicionar</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-cat">Acessórios</span>
+          <h3 class="card-name">Bolsa Camel Couro</h3>
+          <div class="card-price">
+            <span class="price-current">R$ 445,00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="product-card" data-category="masculino">
+        <div class="card-img-wrap">
+          <div class="card-img" style="background: linear-gradient(135deg, #8a9ba8 0%, #6a7b88 100%);">
+            <div class="img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.57a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.57a2 2 0 0 0-1.34-2.23z"/></svg>
+            </div>
+          </div>
+          <div class="card-badge">Novo</div>
+          <div class="card-actions">
+            <button class="quick-add" data-name="Camiseta Azul Stone" data-price="129">+ Adicionar</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-cat">Masculino</span>
+          <h3 class="card-name">Camiseta Azul Stone</h3>
+          <div class="card-price">
+            <span class="price-current">R$ 129,00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="product-card" data-category="feminino">
+        <div class="card-img-wrap">
+          <div class="card-img" style="background: linear-gradient(135deg, #e8e0d0 0%, #d0c8b8 100%);">
+            <div class="img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.57a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.57a2 2 0 0 0-1.34-2.23z"/></svg>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="quick-add" data-name="Camisa Linho Off-White" data-price="215">+ Adicionar</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-cat">Feminino</span>
+          <h3 class="card-name">Camisa Linho Off-White</h3>
+          <div class="card-price">
+            <span class="price-current">R$ 215,00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="product-card" data-category="acessorios">
+        <div class="card-img-wrap">
+          <div class="card-img" style="background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);">
+            <div class="img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="quick-add" data-name="Relógio Preto Minimal" data-price="680">+ Adicionar</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-cat">Acessórios</span>
+          <h3 class="card-name">Relógio Preto Minimal</h3>
+          <div class="card-price">
+            <span class="price-current">R$ 680,00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="product-card" data-category="masculino">
+        <div class="card-img-wrap">
+          <div class="card-img" style="background: linear-gradient(135deg, #b8a878 0%, #988858 100%);">
+            <div class="img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.57a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.57a2 2 0 0 0-1.34-2.23z"/></svg>
+            </div>
+          </div>
+          <div class="card-badge sale">-15%</div>
+          <div class="card-actions">
+            <button class="quick-add" data-name="Calça Cargo Caramelo" data-price="255">+ Adicionar</button>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-cat">Masculino</span>
+          <h3 class="card-name">Calça Cargo Caramelo</h3>
+          <div class="card-price">
+            <span class="price-old">R$ 300,00</span>
+            <span class="price-current">R$ 255,00</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NOVIDADES DESTAQUE -->
+  <section class="novidades" id="novidades">
+    <div class="novidades-inner">
+      <div class="novidades-text">
+        <p class="section-label">Em Alta Agora</p>
+        <h2 class="section-title">A Peça da<br/><em>Temporada</em></h2>
+        <p class="novidades-desc">O Casaco Oversized Bege da nossa nova coleção já é cult. Confeccionado em lã italiana premium, é a definição de luxo discreto.</p>
+        <ul class="novidades-features">
+          <li>100% Lã Italiana</li>
+          <li>Caimento Oversized</li>
+          <li>Disponível em 4 cores</li>
+        </ul>
+        <button class="btn btn-primary" onclick="document.querySelector('[data-name=\'Casaco Bege Clássico\']').closest('.product-card').scrollIntoView({behavior:'smooth'})">Ver na Loja</button>
+      </div>
+      <div class="novidades-visual">
+        <div class="novidades-card">
+          <div class="nov-img" style="background: linear-gradient(160deg, #d4c5b0, #b0a090);">
+            <div class="img-placeholder">
+              <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.5"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.57a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.57a2 2 0 0 0-1.34-2.23z"/></svg>
+            </div>
+          </div>
+          <div class="nov-tag">Mais Vendido</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="sobre-inner">
+      <div class="section-header">
+        <p class="section-label">Nossa História</p>
+        <h2 class="section-title">Feito com<br/><em>Propósito</em></h2>
+      </div>
+      <div class="sobre-grid">
+        <div class="sobre-item">
+          <div class="sobre-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3>Atemporal</h3>
+          <p>Criamos peças que atravessam tendências. Cada item é pensado para durar anos no seu guarda-roupa.</p>
+        </div>
+        <div class="sobre-item">
+          <div class="sobre-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Sustentável</h3>
+          <p>Materiais rastreados, produção ética e embalagens 100% recicláveis. Moda com consciência.</p>
+        </div>
+        <div class="sobre-item">
+          <div class="sobre-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>Com Afeto</h3>
+          <p>Cada peça é revisada à mão antes de chegar até você. Qualidade não é promessa, é padrão.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO / NEWSLETTER -->
+  <section class="contato" id="contato">
+    <div class="contato-inner">
+      <p class="section-label">Fique por dentro</p>
+      <h2 class="section-title">Receba em<br/><em>Primeira Mão</em></h2>
+      <p class="contato-desc">Novidades, promoções exclusivas e lançamentos direto no seu e-mail.</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="seu@email.com" class="email-input" id="emailInput" />
+        <button class="btn btn-primary" id="subscribeBtn">Inscrever-se</button>
+      </div>
+      <p class="contato-note" id="subscribeMsg"></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">MAISON</div>
+        <p>Moda contemporânea com propósito. Curadoria de peças que transcendem o tempo.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Loja</h4>
+          <a href="#colecao">Coleção</a>
+          <a href="#novidades">Novidades</a>
+          <a href="#">Promoções</a>
+          <a href="#">Lookbook</a>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <a href="#sobre">Sobre Nós</a>
+          <a href="#">Sustentabilidade</a>
+          <a href="#">Carreiras</a>
+          <a href="#contato">Contato</a>
+        </div>
+        <div class="footer-col">
+          <h4>Ajuda</h4>
+          <a href="#">Trocas e Devoluções</a>
+          <a href="#">Tamanhos</a>
+          <a href="#">Rastrear Pedido</a>
+          <a href="#">FAQ</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 MAISON. Todos os direitos reservados.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" aria-label="Pinterest">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.62-.31-1.55c0-1.45.84-2.54 1.89-2.54.89 0 1.32.67 1.32 1.47 0 .9-.57 2.24-.87 3.48-.25 1.04.52 1.88 1.54 1.88 1.85 0 3.09-2.36 3.09-5.15 0-2.13-1.44-3.62-3.49-3.62-2.38 0-3.77 1.79-3.77 3.63 0 .72.27 1.49.62 1.91.07.08.08.15.06.23-.06.26-.2.83-.23.94-.04.15-.13.18-.3.11-1.12-.52-1.82-2.17-1.82-3.5 0-2.85 2.07-5.46 5.97-5.46 3.13 0 5.57 2.23 5.57 5.21 0 3.11-1.96 5.6-4.67 5.6-.91 0-1.77-.47-2.06-1.03l-.56 2.09c-.2.78-.75 1.76-1.12 2.36.85.26 1.74.4 2.67.4 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+        </a>
+        <a href="#" aria-label="TikTok">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART TOAST -->
+  <div class="cart-toast" id="cartToast">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+    <span id="toastMsg">Item adicionado!</span>
+  </div>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Carrinho</h3>
+      <button class="close-cart" id="closeCart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <p>Seu carrinho está vazio</p>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">R$ 0,00</span>
+      </div>
+      <button class="btn btn-primary" style="width:100%">Finalizar Compra</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
